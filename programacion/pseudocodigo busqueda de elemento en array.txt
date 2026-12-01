@@ -1,0 +1,9 @@
+ALGORITMO BusquedaLineal(lista, objetivo)
+    PARA i DESDE 0 HASTA longitud(lista) - 1 HACER
+        SI lista[i] == objetivo ENTONCES
+            RETORNAR i  // Devuelve la posición donde se encontró
+        FIN SI
+    FIN PARA
+    
+    RETORNAR -1  // Indica que el elemento no existe en el array
+FIN ALGORITMO
